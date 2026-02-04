@@ -1,0 +1,22 @@
+How many Scaling Plans are there in our aws ?
+
+How many EC2 instances are there?
+List EC2 instances
+Give details about i-04f9812a867190023
+
+How many load balancers are there?
+List ELB
+
+How many glue jobs are avaliable in our aws ?
+List Glue jobs in our aws
+Give details about dev_aws_bronze_cloud_recomm_job dev_aws_bronze_component_job
+
+How many S3 buckets are there?
+List S3 buckets
+
+How many secrets are there
+List all the secrets in our aws ?
+Details of dev/fintigration/HCPTerraform/Infotech
+
+
+

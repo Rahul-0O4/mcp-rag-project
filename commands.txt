@@ -1,0 +1,6 @@
+myvenv/Scripts/activate
+
+Start backend : uvicorn api.app:app --reload
+Start Frontend : streamlit run ui/app.py
+
+How many glue services are avaliable in our aws ?
